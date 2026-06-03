@@ -30,8 +30,10 @@ The infection progressively worsens over time, grouped into three distinct phase
 ### Prevention & Cure
 - The `M_IMMUNE` (Mushroom Immune) trait prevents contracting the infection entirely.
 - The `POISRESIST` trait slightly resists and slows down the progression of the infection.
-- Taking medications that grant the `antifungal` effect will reverse the progression of the fungus, eventually curing it entirely.
-- The Blood Filter bionic can also purge the infection from the bloodstream.
+- **Antifungal Drug** (`antifungal`): This is the primary and direct medical cure. Taking medications that grant the `antifungal` effect will reverse the progression of the fungus, eventually curing it entirely. [source: references/source/Cataclysm-DDA/data/json/items/comestibles/med.json]
+- **Blood Filter CBM** (`bio_blood_filter`): Activating this bionic can purge the infection from the bloodstream. [source: references/source/Cataclysm-DDA/data/help/texts.json]
+
+*(Note: Certain items like Concentrated Acetic Acid (`acetic_acid`) and Triffid Antifungal Sac (`triffid_antifungal`) describe themselves as antifungal agents but require chemistry refinement to craft actual drugs before medical use.)*
 
 ## Monsters & NPCs
 
