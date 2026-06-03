@@ -1,0 +1,21 @@
+# Navigation
+
+* [Home](Home)
+* Architecture
+  * [Overview](Architecture-Overview)
+  * [Data Flow](Architecture-Data-Flow)
+* Components
+  * [Components Index](Components)
+* Guides
+  * [Getting Started](Guides-Getting-Started)
+  * [Troubleshooting](Guides-Troubleshooting)
+* Reference
+  * [Configuration](Reference-Configuration)
+  * [Data Models](Reference-Data-Models)
+* Knowledge Base
+  * [Source Map](Source-Map)
+  * [Glossary](Glossary)
+  * [Open Questions](Open-Questions)
+  * [Fungal Infection](Concept-Fungal-Infection)
+* Species
+  * [FUNGUS](Species-Fungus)
