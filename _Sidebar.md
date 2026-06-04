@@ -21,5 +21,6 @@
   * [Portal Storms](Concept-Portal-Storms)
   * [Radiation](Concept-Radiation)
   * [The Mycus](Concept-The-Mycus)
+  * [CBM Slots](Concept-CBM-Slots)
 * Species
   * [FUNGUS](Species-Fungus)
