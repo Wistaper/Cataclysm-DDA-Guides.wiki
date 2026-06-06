@@ -22,5 +22,7 @@
   * [Radiation](Concept-Radiation)
   * [The Mycus](Concept-The-Mycus)
   * [CBM Slots](Concept-CBM-Slots)
+  * [Building Roofs](Concept-Building-Roofs)
+  * [Fire Mechanics](Concept-Fire)
 * Species
   * [FUNGUS](Species-Fungus)
