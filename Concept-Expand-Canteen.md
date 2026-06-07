@@ -8,32 +8,44 @@ Constructing it gives your camp a reliable water source (well) and advanced cook
 ### Layout Illustration (End Result)
 
 ```text
-   +++++==+++==+++++
-   +rrrr+ff.fc++fff+
-   o..........o....+
-   +rrrr.+.ccc=...a+
-   o..........o....+
-   +rrrr++rr.rr+ff.+
-   ++++++++=++++++++
-       +.........+
-       +.hth.hth.+
-       o.hth.hth.o
-       =.hth.hth.+
-       o.hth.hth.o
-       ++.......++
-        ++o+=+o++
+Expansion: modular_canteen/version_1
+Recipe ID: faction_base_canteen_0
+Description: Canteen version 1.  Provides cooking recipes, stoves, well, cellar
+Size: 24 x 24
+Layers applied: 20
+Source dir: references/source/Cataclysm-DDA/data/json/mapgen/basecamps/expansion/modular_canteen/version_1
+
+ ^^^ ^^^   ^^^ ^^^
+ ^^^ ^^^ & ^^^ ^^^
+                  
+|||||||"|+|"|.|.| 
+|.....|.....|.... 
+"...........".... 
+|.....|.....+..#| 
+"...........".... 
+|.....|.....|.... 
+|||||||||+|||||.| 
+ ###|.........|   
+    |.........|   
+  o "........."#  
+    +.........|#  
+    "........."#  
+    ||.......||   
+     ||"|+|"||    
+
+Legend:
+  #  f_stool                                  [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-seats.json]
+  #  f_bench                                  [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-seats.json]
+  ^  f_planter                                [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-domestic_plants.json]
+  o  f_birdbath                               [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-decorative.json]
+  "  t_window_no_curtains                     [terrain]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/terrain-windows.json]
+  &  t_water_pump                             [terrain]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/terrain-manufactured.json]
+  +  t_door_metal_c                           [terrain]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/terrain-doors.json]
+  .  t_dirtfloor                              [terrain]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/terrain-floors-indoor.json]
+  .  t_thconc_floor                           [terrain]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/terrain-floors-indoor.json]
+  |  t_sconc_wall                             [terrain]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/terrain-walls.json]
 ```
 
-### Legend
-* `+` : Building Walls
-* `=` : Doors
-* `o` : Windows
-* `r` : Racks / Pantry storage
-* `c` : Kitchen Counters
-* `hth` : Dining Tables and Chairs
-* `f` : Fireplaces, Stoves, and Ovens
-* `a` : Water well / Pump
-* `.` : Floor
 
 ## Version 2: Enhanced Canteen
 This upgrade adds a windmill, a still for alcohol production, and even more planters for herbs and minor crops.
@@ -41,39 +53,60 @@ This upgrade adds a windmill, a still for alcohol production, and even more plan
 ### Layout Illustration (End Result)
 
 ```text
- PPPP PPPP PPPP PPPP
- PPPP PPPP PPPP PPPP
+Expansion: modular_canteen/version_2
+Recipe ID: faction_base_canteen_2_0
+Description: Canteen version 2.  Version 1 plus still, windmill, and more planters
+Size: 24 x 24
+Layers applied: 39
+Source dir: references/source/Cataclysm-DDA/data/json/mapgen/basecamps/expansion/modular_canteen/version_2
 
- PPPP PPPP PPPP PPPP
- PPPP PPPP PPPP PPPP
+ ^^^ ^^^ ^^^ ^^^ ^^^
+ ^^^ ^^^ ^^^ ^^^ ^^^
+                    
+ ^^^ ^^^ ^^^ ^^^ ^^^
+ ^^^ ^^^ ^^^ ^^^ ^^^
+                    
+ ^^^ ^^^ ^^^ ^^^ ^^^
+ ^^^ ^^^ ^^^ ^^^ ^^^
+                    
+||||||||||"|+|"| ^^^
+|{{{{{{{{{##.##| ^^^
+|O............."    
+|{{{{{{{.|.###.+    
+|O............."#   
+|{{{{{{{{...{{{|#  o
+||||||||||+|||||#   
+|O{{{|.........| & T
+|O...|.###.###."    
+|O...+.###.###.|.U.|
+|O..^|.###.###."...=
+|O..#|.###.###.+...=
+|O#.#|........."...=
+||||"|||"|||"|+|^#.|
 
- PPPP PPPP PPPP PPPP
- PPPP PPPP PPPP PPPP
-
-....................
-.fffffffffff.ff.
-.f..............
-.fffffff...ccc..
-.f..............f
-.fffffffft.trrr.f  f
-................f
-.ffff............  f
-.f.....hth.hth..
-.f.....hth.hth...f..
-.f..v..hth.hth.....f
-.f..a..hth.hth.....f
-.fs.c..............f
-................ff..
+Legend:
+  #  f_counter                                [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-surfaces.json]
+  #  f_woodstove                              [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-fireplaces.json]
+  #  f_bench                                  [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-seats.json]
+  #  f_chair                                  [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-seats.json]
+  #  f_table                                  [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-surfaces.json]
+  #  f_stool                                  [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-seats.json]
+  =  f_smoking_rack                           [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-tools.json]
+  O  f_standing_tank                          [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-storage.json]
+  O  f_fvat_empty                             [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-tools.json]
+  T  f_wind_mill                              [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-tools.json]
+  U  f_kiln_empty                             [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-tools.json]
+  ^  f_planter                                [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-domestic_plants.json]
+  ^  f_still                                  [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-tools.json]
+  ^  f_butcher_rack                           [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-tools.json]
+  o  f_birdbath                               [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-decorative.json]
+  {  f_rack_wood                              [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-storage.json]
+  {  f_rack                                   [furniture]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/furniture-storage.json]
+  "  t_window_no_curtains                     [terrain]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/terrain-windows.json]
+  &  t_water_pump                             [terrain]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/terrain-manufactured.json]
+  +  t_door_metal_c                           [terrain]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/terrain-doors.json]
+  .  t_thconc_floor                           [terrain]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/terrain-floors-indoor.json]
+  .  t_dirtfloor                              [terrain]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/terrain-floors-indoor.json]
+  |  t_sconc_wall                             [terrain]  [source: references/source/Cataclysm-DDA/data/json/furniture_and_terrain/terrain-walls.json]
 ```
 
-### Legend
-* `P` : Planters
-* `f` : Fences
-* `.` : Dirt / Floor
-* `r` : Racks
-* `c` : Kitchen Counters
-* `hth` : Dining Tables
-* `a` : Water well / Pump
-* `v` : Fermentation Vats / Still
-* `s` : Wood stove / Fireplace
-* `t` : Tables

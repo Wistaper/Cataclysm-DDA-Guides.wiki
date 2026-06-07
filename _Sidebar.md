@@ -20,6 +20,7 @@
   * [Dermatik Infection](Concept-Dermatik-Infection)
   * [Portal Storms](Concept-Portal-Storms)
   * [Radiation](Concept-Radiation)
+  * [Mutations & Mutagens](Concept-Mutations)
   * [The Mycus](Concept-The-Mycus)
   * [CBM Slots](Concept-CBM-Slots)
   * [Building Roofs](Concept-Building-Roofs)
@@ -34,3 +35,5 @@
     * [Workshop](Concept-Expand-Workshop)
 * Species
   * [FUNGUS](Species-Fungus)
+* Tools
+  * [Structure Viewer](Tool-Structure-Viewer)
