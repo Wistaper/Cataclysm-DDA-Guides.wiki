@@ -24,5 +24,13 @@
   * [CBM Slots](Concept-CBM-Slots)
   * [Building Roofs](Concept-Building-Roofs)
   * [Fire Mechanics](Concept-Fire)
+  * [Expand Base](Concept-Expand-Base)
+    * [Canteen](Concept-Expand-Canteen)
+    * [Farm](Concept-Expand-Farm)
+    * [Garage](Concept-Expand-Garage)
+    * [Livestock](Concept-Expand-Livestock)
+    * [Saltworks](Concept-Expand-Saltworks)
+    * [Storehouse](Concept-Expand-Storehouse)
+    * [Workshop](Concept-Expand-Workshop)
 * Species
   * [FUNGUS](Species-Fungus)
