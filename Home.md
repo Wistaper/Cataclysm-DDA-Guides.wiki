@@ -6,5 +6,6 @@ This branch contains the active documentation and reference code snapshots for t
 
 ## Featured Guides
 * [0.H to 0.I Migration Guide](Migration-Guide-0.H-to-0.I)
+* [Graphics Settings for Terminal Port](Explain-Settings-Graphics-Terminal-Port)
 
 _(More articles will be added here as the documentation effort for 0.I progresses.)_
