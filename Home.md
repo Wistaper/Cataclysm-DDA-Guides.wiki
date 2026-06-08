@@ -1,11 +1,9 @@
-# Cataclysm-DDA 0.I Guides
+# Cataclysm-DDA Guides
 
-Welcome to the documentation for **Cataclysm-DDA 0.I**.
+This page lets you choose documentation for a specific game version.
 
-This branch contains the active documentation and reference code snapshots for the `0.I` stable release cycle.
+## Available versions
 
-## Featured Guides
-* [0.H to 0.I Migration Guide](Migration-Guide-0.H-to-0.I)
-* [Graphics Settings for Terminal Port](Explain-Settings-Graphics-Terminal-Port)
+- [0-H-Home](0-H-Home)
 
-_(More articles will be added here as the documentation effort for 0.I progresses.)_
+*(Note: Content is branch-specific. To contribute, open a PR against the appropriate version branch.)*
