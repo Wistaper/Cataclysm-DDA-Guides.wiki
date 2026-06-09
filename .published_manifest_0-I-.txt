@@ -1,4 +1,0 @@
-0-I-Home.md
-0-I-Migration-Guide-0.H-to-0.I.md
-0-I-Settings-in-Terminal-Build.md
-0-I-UI-Problems.md
