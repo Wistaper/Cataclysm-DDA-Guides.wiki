@@ -8,6 +8,8 @@
       * [Settings for Terminal Build Players](Ito-Settings-Terminal-Build)
     * Problems in Terminal Experience
       * [UI Problems](Ito-UI-Problems)
+    * Interactions
+      * [Advanced Recovery](Ito-Advanced-Recovery)
   * 0.H Stable Release
     * [[0.H] Herbert home](Herbert-Home)
     * Getting Started

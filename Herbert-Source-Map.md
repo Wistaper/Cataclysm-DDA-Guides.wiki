@@ -16,9 +16,9 @@ Use citation formats from `AGENTS.md`:
 
 | Category | Source Path | Role | Related Wiki Page |
 |---|---|---|---|
-| Application Logic (C++) | `references/source/Cataclysm-DDA/src/` | Core application logic, systems, and entry point. | [Architecture Overview](Architecture-Overview) |
-| JSON Data & Configuration | `references/source/Cataclysm-DDA/data/` | Defines in-game entities, items, monsters, and configs. | [Reference Data Models](Reference-Data-Models) |
-| Unit Tests | `references/source/Cataclysm-DDA/tests/` | Test suites for validating core behavior. | [Architecture Data Flow](Architecture-Data-Flow) |
-| Development Tools | `references/source/Cataclysm-DDA/tools/` | Scripts for repository maintenance and formatting. | [Guides Troubleshooting](Guides-Troubleshooting) |
-| Translations | `references/source/Cataclysm-DDA/lang/` | Translation files and related tools. | [Components](Components) |
-| Assets / Graphics | `references/source/Cataclysm-DDA/gfx/` | Tilesets and related graphic assets. | [Components](Components) |
+| Application Logic (C++) | `references/source/Cataclysm-DDA/src/` | Core application logic, systems, and entry point. | [Architecture Overview](Herbert-Architecture-Overview) |
+| JSON Data & Configuration | `references/source/Cataclysm-DDA/data/` | Defines in-game entities, items, monsters, and configs. | [Reference Data Models](Herbert-Reference-Data-Models) |
+| Unit Tests | `references/source/Cataclysm-DDA/tests/` | Test suites for validating core behavior. | [Architecture Data Flow](Herbert-Architecture-Data-Flow) |
+| Development Tools | `references/source/Cataclysm-DDA/tools/` | Scripts for repository maintenance and formatting. | [Guides Troubleshooting](Herbert-Troubleshooting) |
+| Translations | `references/source/Cataclysm-DDA/lang/` | Translation files and related tools. | [Components](Herbert-Components) |
+| Assets / Graphics | `references/source/Cataclysm-DDA/gfx/` | Tilesets and related graphic assets. | [Components](Herbert-Components) |

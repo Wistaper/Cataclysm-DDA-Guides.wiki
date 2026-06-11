@@ -12,12 +12,12 @@ Once you have established a basic faction camp (using a bulletin board), your ca
 ## Standard Modular Expansions
 When expanding onto empty fields or farmland, you will typically have access to the modular field camp expansions. Each expansion specializes in a certain aspect of survival and unlocks new basecamp recipes.
 
-*   [Modular Canteen](Concept-Expand-Canteen) - Kitchen, dining, and water.
-*   [Modular Farm](Concept-Expand-Farm) - Crop production and sheds.
-*   [Modular Garage](Concept-Expand-Garage) - Vehicle storage and mechanics.
-*   [Modular Livestock Area](Concept-Expand-Livestock) - Animal husbandry.
-*   [Modular Storehouse](Concept-Expand-Storehouse) - Massive item storage.
-*   [Modular Fabrication Workshop](Concept-Expand-Workshop) - Metalworking, welding, and crafting.
+*   [Modular Canteen](Herbert-Canteen) - Kitchen, dining, and water.
+*   [Modular Farm](Herbert-Frams) - Crop production and sheds.
+*   [Modular Garage](Herbert-Garage) - Vehicle storage and mechanics.
+*   [Modular Livestock Area](Herbert-Livestock) - Animal husbandry.
+*   [Modular Storehouse](Herbert-Storehouse) - Massive item storage.
+*   [Modular Fabrication Workshop](Herbert-Workshop) - Metalworking, welding, and crafting.
 
 *Note: There are also specialized expansions if you build your camp inside a Mansion, Firestation, Evac Shelter, or Military Outpost. Those utilize the existing architecture instead of the modular blueprints.*
 

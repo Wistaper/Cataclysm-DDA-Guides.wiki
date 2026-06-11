@@ -3,7 +3,7 @@
 The Mycus is a vast, alien fungal hivemind intent on assimilating the Earth. While standard fungal spores cause deadly parasitic infections, the Mycus offers a path of symbiotic evolution for those willing to embrace it.
 
 ## Infection vs. Symbiosis
-Standard encounters with fungal spores lead to a fatal [Fungal Infection](Concept-Fungal-Infection) where the host's body is violently consumed to spawn more spores.
+Standard encounters with fungal spores lead to a fatal [Fungal Infection](Herbert-Fungal-Infection) where the host's body is violently consumed to spawn more spores.
 However, a character can intentionally commune with the Mycus by consuming specific Marloss items—most notably Marloss Berries, Marloss Seeds, and Marloss Sap. Doing so sets the player on a unique, mutually exclusive mutation path.
 
 ## The Mycus Threshold
