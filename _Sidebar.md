@@ -10,6 +10,8 @@
       * [UI Problems](Ito-UI-Problems)
     * Interactions
       * [Advanced Recovery](Ito-Advanced-Recovery)
+    * Faction Camp
+      * [Missing Calories: Understanding Faction Camp Food Distribution](Ito-Missing-Calories)
   * 0.H Stable Release
     * [[0.H] Herbert home](Herbert-Home)
     * Getting Started
