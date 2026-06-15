@@ -6,6 +6,7 @@
     * Getting Started with Ito
       * [Migration Guide from 0.H](Ito-Migration-Guide)
       * [Settings for Terminal Build Players](Ito-Settings-Terminal-Build)
+      * [The State of ATMs, Cash Cards, and Money](Ito-Legacy-Currency-and-ATMs)
     * Problems in Terminal Experience
       * [UI Problems](Ito-UI-Problems)
     * Interactions
